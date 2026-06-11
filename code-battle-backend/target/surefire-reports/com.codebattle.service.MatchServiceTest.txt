@@ -1,0 +1,26 @@
+-------------------------------------------------------------------------------
+Test set: com.codebattle.service.MatchServiceTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.343 s <<< FAILURE! -- in com.codebattle.service.MatchServiceTest
+com.codebattle.service.MatchServiceTest.dsaBattleAssignsExactlyTwoQuestionsWithAllowedTags -- Time elapsed: 0.305 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.codebattle.entity.Match.getProblemIds()" because "match" is null
+	at com.codebattle.service.MatchServiceTest.dsaBattleAssignsExactlyTwoQuestionsWithAllowedTags(MatchServiceTest.java:79)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+com.codebattle.service.MatchServiceTest.mixedBattleGetsCorrectComposition -- Time elapsed: 0.013 s <<< ERROR!
+java.lang.UnsupportedOperationException
+	at java.base/java.util.ImmutableCollections.uoe(ImmutableCollections.java:142)
+	at java.base/java.util.ImmutableCollections$AbstractImmutableList.set(ImmutableCollections.java:262)
+	at java.base/java.util.Collections.swap(Collections.java:525)
+	at java.base/java.util.Collections.shuffle(Collections.java:486)
+	at java.base/java.util.Collections.shuffle(Collections.java:454)
+	at java.base/java.util.Collections.shuffle(Collections.java:434)
+	at com.codebattle.service.MatchService.assignRandomProblem(MatchService.java:204)
+	at com.codebattle.service.MatchService.createOrJoinMatch(MatchService.java:136)
+	at com.codebattle.service.MatchServiceTest.mixedBattleGetsCorrectComposition(MatchServiceTest.java:121)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

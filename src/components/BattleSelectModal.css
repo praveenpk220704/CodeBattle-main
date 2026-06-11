@@ -1,0 +1,60 @@
+.battle-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(15, 23, 42, 0.75);
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    padding: 1rem;
+    animation: fadeInModalOverlay 0.3s ease-out forwards;
+}
+
+.battle-modal-container {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 24px;
+    animation: slideUpModalContainer 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeInModalOverlay {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUpModalContainer {
+    from {
+        opacity: 0;
+        transform: translateY(24px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Custom scrollbar styling inside modal */
+.battle-modal-container ::-webkit-scrollbar {
+    width: 6px;
+}
+
+.battle-modal-container ::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.battle-modal-container ::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 9999px;
+}
+
+.battle-modal-container ::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
